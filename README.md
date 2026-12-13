@@ -1,94 +1,154 @@
+<!-- ======================= ANIMATED HERO ======================= -->
 <div align="center">
 
-<!-- ============ HEADER ============ -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:00D9FF,100:7F00FF&height=230&section=header&text=Pasindu%20Premarathna&fontSize=48&fontColor=ffffff&animation=twinkling&fontAlignY=36&desc=Data%20Engineer%20%E2%80%A2%20.NET%20Developer%20%E2%80%A2%20Open%20Source%20Creator&descAlignY=58&descSize=17" width="100%"/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:00D9FF,100:1a1b27&height=180&section=header&text=Pasindu%20Premarathna&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Data%20Engineer%20%7C%20.NET%20Developer%20%7C%20Open%20Source%20Creator&descAlignY=55&descSize=16"/>
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2800&pause=900&color=00D9FF&center=true&vCenter=true&multiline=false&repeat=true&width=720&height=50&lines=Hi+there+%F0%9F%91%8B+I'm+Pasindu;Data+Engineer+%40+AffixCon+%E2%9A%A1;I+build+Lakehouses+on+Databricks+%F0%9F%A7%B1;Creator+of+dcvpg+%F0%9F%9B%A1%EF%B8%8F+%E2%80%94+stop+bad+data+early;.NET+%7C+Azure+%7C+Snowflake+%7C+AI+Automation;Always+learning%2C+always+shipping+%F0%9F%9A%80" alt="Typing SVG"/>
+</a>
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Data+Engineer+%40+AffixCon;.NET+Developer+%7C+AI+%26+Automation+Builder;BSc.+IT+%40+UCSC+%7C+BBM+%40+UoK;Creator+of+dcvpg+%F0%9F%9B%A1%EF%B8%8F;Always+learning%2C+always+building+%F0%9F%9A%80)](https://git.io/typing-svg)
+<br/>
 
-<!-- ============ QUICK LINKS ============ -->
+<a href="https://www.pasindupremarathna.dev"><img src="https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=googlechrome&logoColor=00D9FF"/></a>
+<a href="https://www.linkedin.com/in/pasindu-premarathna-22888b314"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2"/></a>
+<a href="mailto:pasindupremarathna11@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=EA4335"/></a>
+<a href="https://www.datacamp.com/portfolio/premaraas22017"><img src="https://img.shields.io/badge/DataCamp-0d1117?style=for-the-badge&logo=datacamp&logoColor=03EF62"/></a>
+<a href="https://orcid.org/0009-0005-8078-4312"><img src="https://img.shields.io/badge/ORCID-0d1117?style=for-the-badge&logo=orcid&logoColor=A6CE39"/></a>
 
-[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-00D9FF?style=for-the-badge&logoColor=white)](https://www.pasindupremarathna.dev)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pasindu-premarathna-22888b314)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pasindupremarathna11@gmail.com)
-[![DataCamp](https://img.shields.io/badge/DataCamp-03EF62?style=for-the-badge&logo=datacamp&logoColor=white)](https://www.datacamp.com/portfolio/premaraas22017)
-[![ORCID](https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0005-8078-4312)
+<br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=pasindudilshan1&color=00D9FF&style=flat-square&label=Profile+Views" alt="Profile Views"/>
-<img src="https://img.shields.io/github/followers/pasindudilshan1?style=flat-square&color=00D9FF&label=Followers" alt="Followers"/>
+<img src="https://komarev.com/ghpvc/?username=pasindudilshan1&color=00D9FF&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile views"/>
+<img src="https://img.shields.io/github/followers/pasindudilshan1?style=for-the-badge&color=7F00FF&label=FOLLOWERS&logo=github" alt="Followers"/>
+<img src="https://img.shields.io/github/stars/pasindudilshan1/dcvpg?style=for-the-badge&color=FFD700&label=dcvpg+STARS&logo=github" alt="dcvpg stars"/>
 
 </div>
 
----
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
 ## 👨‍💻 About Me
 
+<table>
+<tr>
+<td width="62%" valign="top">
+
 > *"The best way to predict the future is to create it."*
 
-💡 **Data Engineer & .NET Developer** from **Colombo, Sri Lanka 🇱🇰**. I build data platforms and ETL pipelines on **Databricks, Azure and Snowflake**, and scalable web apps with **ASP.NET MVC, Web API and C#**. Creator of **[dcvpg](https://github.com/pasindudilshan1/dcvpg)**, an open-source tool that stops bad data before it reaches production.
+I'm a **Data Engineer & .NET Developer** from **Colombo, Sri Lanka 🇱🇰**.
+I design **lakehouses and ETL pipelines** on **Databricks, Azure and Snowflake**, and build scalable apps with **ASP.NET MVC, Web API and C#**.
 
-|  | Details |
-|---|---|
-| 🏢 **Current Role** | **Data Engineer @ AffixCon** (6+ months, ongoing) |
-| 💼 **Previous Role** | Software Developer Trainee @ **AlgotechSys** |
-| 🎓 **Education** | BSc. Information Technology @ **UCSC** · BBM (Hons) Accounting Information Systems @ **University of Kelaniya** |
-| 🔭 **Focus** | Data Engineering & ETL · Databricks Lakehouse · C# / ASP.NET · Azure Cloud · AI & Automation |
-| 🌱 **Learning** | Microsoft Fabric Analytics Engineer · SnowPro Associate · Advanced Azure · Data Engineering at Scale |
-| 🛡️ **Open Source** | [dcvpg](https://github.com/pasindudilshan1/dcvpg): Data Contract Validator & Pipeline Guardian |
-| 🏛️ **Memberships** | Institute of Analytics (Student Member, ID: 2507B17750) · CA Sri Lanka (Corporate Level Student) |
+- 🏢 **Now:** Data Engineer @ **AffixCon**
+- 💼 **Before:** Software Developer Trainee @ **AlgotechSys**
+- 🛡️ **Building:** [**dcvpg**](https://github.com/pasindudilshan1/dcvpg), an open-source guard that stops bad data before production
+- 🎓 **Studying:** BSc IT @ **UCSC** · BBM (Hons) AIS @ **University of Kelaniya**
+- 📚 **Certifying:** Microsoft Fabric Analytics Engineer · SnowPro Associate
+- 🥈 **1st Runner-Up**, SDG Youth Challenge 2025
+- 💬 **Ask me about:** Databricks, Delta Lake, data contracts, C#, N8N
+
+</td>
+<td width="38%" align="center" valign="middle">
+
+<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="100%" alt="Coding"/>
+
+</td>
+</tr>
+</table>
 
 <details>
-<summary>⚡ <b>What I'm Up To Right Now</b> (click to expand)</summary>
+<summary>⚡ <b>What I'm up to right now</b> (click to expand)</summary>
 <br>
 
-- 🏢 **Working** as Data Engineer at AffixCon (6+ months and continuing)
-- 🔧 **Building** production data pipelines, lakehouse architectures and ETL workflows
-- 🎓 **Studying** IT at UCSC & Accounting Information Systems at UoK
-- 🔨 **Developing** ASP.NET applications and cloud-based solutions on Azure
-- 📊 **Analyzing** business data with Power BI, SQL, and Python
-- 🤖 **Creating** AI automation workflows using N8N and Azure services
-- ☁️ **Deploying** solutions on Azure, AWS, and Google Cloud
-- 📚 **Preparing** for Microsoft Fabric Analytics Engineer certification
-- 🛡️ **Maintaining** [dcvpg](https://github.com/pasindudilshan1/dcvpg), an open-source data contract & pipeline guardian
-- 🏆 **Achieved** 1st Runner-Up at SDG Youth Challenge 2025
-- 🤝 **Contributing** to the FOSS Community and university tech organizations
-- 💻 **Managing** projects with Agile/Scrum, Azure DevOps and Git
+| | |
+|---|---|
+| 🔧 | Shipping production pipelines, lakehouse architectures and ETL workflows |
+| 🔨 | Developing ASP.NET apps and cloud solutions on Azure |
+| 🤖 | Building AI automation with N8N, Azure and LLMs |
+| 📊 | Turning business data into decisions with Power BI, SQL and Python |
+| ☁️ | Deploying on Azure, AWS and Google Cloud |
+| 🛡️ | Maintaining and growing **dcvpg** |
+| 🤝 | Contributing to the FOSS Community and university tech groups |
 
 </details>
 
----
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
-## 💼 Experience
-
-| Role | Company | Duration | Highlights |
-|---|---|---|---|
-| **Data Engineer** | AffixCon | 6+ months · Present | Building and maintaining data pipelines, ETL workflows and analytics solutions in production |
-| **Software Developer Trainee** | AlgotechSys | 1 year | ASP.NET MVC & Web API development, SQL Server, Azure cloud services |
-
----
-
-## 🌟 Featured Open Source: dcvpg
+## 🛠️ Tech Stack
 
 <div align="center">
 
-### 🛡️ [dcvpg: Data Contract Validator & Pipeline Guardian](https://github.com/pasindudilshan1/dcvpg)
+**Languages & Frameworks**<br/>
+<img src="https://skillicons.dev/icons?i=cs,dotnet,python,java,js,dart,php,react,angular,flutter,nodejs,laravel&perline=12" />
 
-[![GitHub Stars](https://img.shields.io/github/stars/pasindudilshan1/dcvpg?style=for-the-badge&color=FFD700&logo=github)](https://github.com/pasindudilshan1/dcvpg/stargazers)
-[![GitHub Forks](https://img.shields.io/github/forks/pasindudilshan1/dcvpg?style=for-the-badge&color=00D9FF&logo=github)](https://github.com/pasindudilshan1/dcvpg/forks)
-[![GitHub Issues](https://img.shields.io/github/issues/pasindudilshan1/dcvpg?style=for-the-badge&color=FF6B6B&logo=github)](https://github.com/pasindudilshan1/dcvpg/issues)
-[![License](https://img.shields.io/github/license/pasindudilshan1/dcvpg?style=for-the-badge&color=03EF62)](https://github.com/pasindudilshan1/dcvpg/blob/main/LICENSE)
+**Data Engineering & Databases**<br/>
+<img src="https://skillicons.dev/icons?i=kafka,hadoop,mysql,postgres,mongodb,supabase&perline=12" />
+<br/>
+<img src="https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white"/>
+<img src="https://img.shields.io/badge/Apache_Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white"/>
+<img src="https://img.shields.io/badge/Delta_Lake-00ADD4?style=flat-square&logo=delta&logoColor=white"/>
+<img src="https://img.shields.io/badge/Snowflake-29B5E8?style=flat-square&logo=snowflake&logoColor=white"/>
+<img src="https://img.shields.io/badge/Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white"/>
+<img src="https://img.shields.io/badge/dbt-FF694B?style=flat-square&logo=dbt&logoColor=white"/>
+<img src="https://img.shields.io/badge/Azure_Data_Factory-0078D4?style=flat-square&logo=microsoftazure&logoColor=white"/>
+<img src="https://img.shields.io/badge/Microsoft_Fabric-117865?style=flat-square&logo=microsoft&logoColor=white"/>
+<img src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white"/>
 
-> **Catch schema drift, quality violations, and freshness SLA breaches before they reach production.**
+**Cloud & DevOps**<br/>
+<img src="https://skillicons.dev/icons?i=azure,aws,gcp,docker,git,github,githubactions&perline=12" />
+
+**Analytics, AI & Tools**<br/>
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black"/>
+<img src="https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/Alteryx-0078C0?style=flat-square&logo=alteryx&logoColor=white"/>
+<img src="https://img.shields.io/badge/N8N-EA4B71?style=flat-square&logo=n8n&logoColor=white"/>
+<img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white"/>
+<img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white"/>
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white"/>
+<br/>
+<img src="https://skillicons.dev/icons?i=vscode,visualstudio,idea&perline=12" />
 
 </div>
 
-| Feature | What it does |
-|---|---|
-| 🔍 **Schema Drift Detection** | Catches column additions, drops & type changes automatically |
-| ✅ **Data Quality Validation** | Asserts nullability, ranges, regex patterns & referential rules |
-| ⏰ **Freshness SLA Monitoring** | Alerts when pipeline data goes stale beyond defined thresholds |
-| 🚦 **Pipeline Gate Integration** | Blocks bad data at the source, before it poisons downstream |
-| 📋 **Data Contract as Code** | Define and version your data contracts in YAML/JSON |
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+
+## 🌟 Featured Work
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🛡️ [dcvpg](https://github.com/pasindudilshan1/dcvpg)
+**Data Contract Validator & Pipeline Guardian**
+
+Catch schema drift, quality violations and freshness SLA breaches **before** they reach production.
+
+- 🔍 Schema drift detection
+- ✅ Data quality assertions
+- ⏰ Freshness SLA monitoring
+- 🚦 Pipeline gate integration
+- 📋 Data contracts as code (YAML/JSON)
+
+<a href="https://github.com/pasindudilshan1/dcvpg"><img src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/pin/?username=pasindudilshan1&repo=dcvpg&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00D9FF&icon_color=00D9FF&text_color=c9d1d9"/></a>
+
+</td>
+<td width="50%" valign="top">
+
+### 🍽️ [Restaurant Analytics on Databricks](https://github.com/pasindudilshan1/restaurant-analytics-databricks)
+**End-to-end Data + AI + BI lakehouse**
+
+5 UAE locations · 500 customers · ~8,000 orders · live streams.
+
+- 📥 Event Hub streaming + Lakeflow CDC
+- 🏗️ Medallion on Unity Catalog & Delta
+- ⭐ Star schema with DQ expectations
+- 🤖 Mosaic AI `ai_query()` sentiment
+- 📊 AI/BI dashboards, Workflows orchestration
+
+<a href="https://github.com/pasindudilshan1/restaurant-analytics-databricks"><img src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/pin/?username=pasindudilshan1&repo=restaurant-analytics-databricks&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00D9FF&icon_color=00D9FF&text_color=c9d1d9"/></a>
+
+</td>
+</tr>
+</table>
 
 <div align="center">
 
@@ -96,324 +156,145 @@
 
 </div>
 
----
+<details>
+<summary>🔥 <b>More projects</b> (click to expand)</summary>
+<br>
 
-## 🌟 Featured Project: Restaurant Analytics on Databricks
-
-<div align="center">
-
-### 🍽️ [End-to-End Restaurant Analytics Platform on Databricks](https://github.com/pasindudilshan1/restaurant-analytics-databricks)
-
-[![Databricks](https://img.shields.io/badge/Built_on-Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white)](https://github.com/pasindudilshan1/restaurant-analytics-databricks)
-[![Azure](https://img.shields.io/badge/Azure-Event_Hub_+_SQL_DB-0078D4?style=for-the-badge&logo=microsoft-azure&logoColor=white)](https://github.com/pasindudilshan1/restaurant-analytics-databricks)
-[![Delta Lake](https://img.shields.io/badge/Delta_Lake-Medallion-00ADD4?style=for-the-badge&logo=delta&logoColor=white)](https://github.com/pasindudilshan1/restaurant-analytics-databricks)
-
-> **A complete, production-style Data + AI + BI platform built entirely inside the Databricks Data Intelligence Platform.**
-
-</div>
-
-Models a restaurant chain with **5 UAE locations**, **500 customers**, **~8,000 historical orders**, live streaming orders and thousands of reviews. Ingestion, transformation, AI sentiment analysis, orchestration and dashboards all on **one platform**.
-
-| Capability | Implementation |
-|---|---|
-| 📥 **Real-Time Ingestion** | Azure Event Hub (Kafka surface) streaming via Spark Declarative Pipelines |
-| 🔄 **CDC Batch Ingestion** | Lakeflow Connect from Azure SQL Database with change data capture |
-| 🏗️ **Medallion Architecture** | Landing → Bronze → Silver → Gold on Unity Catalog & Delta Lake |
-| ⭐ **Star Schema Modeling** | 3 fact tables + 3 dimension tables with data-quality expectations |
-| 🤖 **AI in SQL** | Mosaic AI `ai_query()` for review sentiment & issue categorization |
-| ⚙️ **Orchestration** | Databricks Workflows: daily master job chaining all pipelines |
-| 📊 **AI/BI Dashboards** | Chain Performance & Review Insights dashboards, no external BI tool |
-
----
-
-## 🔥 All Projects
-
-| Project | Tech | Description |
+| Project | Stack | What it does |
 |---|---|---|
-| 🛡️ [**dcvpg**](https://github.com/pasindudilshan1/dcvpg) | `Python` `YAML` `Data Contracts` | Catch schema drift, quality violations & freshness SLA breaches before production. Data contracts as code. |
-| 🍽️ [**Restaurant Analytics on Databricks**](https://github.com/pasindudilshan1/restaurant-analytics-databricks) | `Databricks` `Delta Lake` `Azure` `Spark` | End-to-end lakehouse: streaming + CDC ingestion, medallion architecture, star schema, Mosaic AI sentiment analysis & AI/BI dashboards. |
-| 🤖 [**LocalGPT**](https://github.com/pasindudilshan1/LocalGPT) | `Python` `LLM` `Privacy-First AI` | Run a GPT-powered assistant fully offline on your own machine. No cloud, no data leaks. |
-| 💰 [**Payroll Management System**](https://github.com/pasindudilshan1/Payroll-Management-System) | `ASP.NET` `SQL Server` `C#` | End-to-end payroll with employee management, salary calculation, deductions & automated payslips. |
-| 🌐 [**Web Scraper Tool**](https://github.com/pasindudilshan1/web-scraper-tool) | `Python` `AWS Lambda` `Claude AI` | GUI-powered scraper for SEO metrics & structured content, with a serverless AWS Lambda backend. |
-| 🔬 [**Tech Stack Advisor**](https://github.com/pasindudilshan1/tech-stack-advisor) | `Python` `Docker` `ML` | ML-powered advisor that recommends the best tech stack for a project. Dockerized ML app reference. |
-| 🔄 [**DoE ETL Pipeline**](https://github.com/pasindudilshan1/Powering-Data-for-the-Department-of-Energy---Building-an-ETL-Pipeline) | `Python` `Jupyter` `ETL` | Production-ready ETL pipeline with automated extraction, cleaning & loading of energy data. |
-| 🛒 [**SmartCart**](https://github.com/pasindudilshan1/SmartCart) | `Dart` `Flutter` `AI` | AI-powered shopping cart with automated checkout, product recognition & payment integration. |
-| 📚 [**Library Management System**](https://github.com/pasindudilshan1/Library_Management_System_Project) | `ASP.NET` `SQL Server` | Book cataloging, member management, borrowing system & automated notifications. |
-| 📊 [**DataCamp Portfolio**](https://www.datacamp.com/portfolio/premaraas22017) | `Python` `SQL` `Power BI` | Crime in LA · NYC School Scores · Netflix Movies · Motorcycle Sales · Student Mental Health · HR Analytics |
+| 🤖 [**LocalGPT**](https://github.com/pasindudilshan1/LocalGPT) | `Python` `LLM` | GPT-style assistant that runs fully offline. No cloud, no data leaks. |
+| 💰 [**Payroll Management System**](https://github.com/pasindudilshan1/Payroll-Management-System) | `ASP.NET` `C#` `SQL Server` | Employees, salaries, deductions and automated payslips. |
+| 🌐 [**Web Scraper Tool**](https://github.com/pasindudilshan1/web-scraper-tool) | `Python` `AWS Lambda` `Claude` | GUI scraper for SEO metrics with a serverless backend. |
+| 🔬 [**Tech Stack Advisor**](https://github.com/pasindudilshan1/tech-stack-advisor) | `Python` `Docker` `ML` | Recommends the best tech stack for a project. |
+| 🔄 [**DoE ETL Pipeline**](https://github.com/pasindudilshan1/Powering-Data-for-the-Department-of-Energy---Building-an-ETL-Pipeline) | `Python` `ETL` | Automated extract, clean and load of energy data. |
+| 🛒 [**SmartCart**](https://github.com/pasindudilshan1/SmartCart) | `Flutter` `AI` | AI shopping cart with product recognition and checkout. |
+| 📚 [**Library Management System**](https://github.com/pasindudilshan1/Library_Management_System_Project) | `ASP.NET` `SQL Server` | Cataloging, members, borrowing and notifications. |
+| 📊 [**DataCamp Portfolio**](https://www.datacamp.com/portfolio/premaraas22017) | `Python` `SQL` `Power BI` | LA crime, NYC schools, Netflix, HR analytics and more. |
 
----
+</details>
 
-## 🛠️ Tech Stack
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
-### 💬 Languages
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+## 💼 Experience
 
-### 🔧 Data Engineering Stack
-![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white)
-![Apache Spark](https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apache-spark&logoColor=white)
-![Delta Lake](https://img.shields.io/badge/Delta_Lake-00ADD4?style=for-the-badge&logo=delta&logoColor=white)
-![Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apache-kafka&logoColor=white)
-![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white)
-![Airflow](https://img.shields.io/badge/Apache_Airflow-017CEE?style=for-the-badge&logo=apache-airflow&logoColor=white)
-![Hadoop](https://img.shields.io/badge/Hadoop-66CCFF?style=for-the-badge&logo=apache-hadoop&logoColor=black)
-![Azure Data Factory](https://img.shields.io/badge/Azure_Data_Factory-0078D4?style=for-the-badge&logo=microsoft-azure&logoColor=white)
-![Azure Event Hubs](https://img.shields.io/badge/Azure_Event_Hubs-0078D4?style=for-the-badge&logo=microsoft-azure&logoColor=white)
-![Microsoft Fabric](https://img.shields.io/badge/Microsoft_Fabric-117865?style=for-the-badge&logo=microsoft&logoColor=white)
-![dbt](https://img.shields.io/badge/dbt-FF694B?style=for-the-badge&logo=dbt&logoColor=white)
-![ETL](https://img.shields.io/badge/ETL%2FELT_Pipelines-00D9FF?style=for-the-badge&logoColor=white)
+```mermaid
+timeline
+    title Career Journey
+    AlgotechSys : Software Developer Trainee : ASP.NET MVC, Web API, SQL Server, Azure
+    AffixCon : Data Engineer (Present) : Production pipelines, ETL, lakehouse analytics
+    Open Source : dcvpg : Data contracts and pipeline guardrails
+```
 
-### 🧩 Frameworks & Web
-![ASP.NET](https://img.shields.io/badge/ASP.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-
-### ☁️ Cloud & DevOps
-![Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoft-azure&logoColor=white)
-![AWS](https://img.shields.io/badge/Amazon_AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=for-the-badge&logo=azure-devops&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
-### 📊 Data Analytics & BI
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=power-bi&logoColor=black)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
-![Alteryx](https://img.shields.io/badge/Alteryx-0078C0?style=for-the-badge&logo=alteryx&logoColor=white)
-
-### 🗄️ Databases
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-
-### 🤖 AI & Automation
-![N8N](https://img.shields.io/badge/N8N-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-![Claude AI](https://img.shields.io/badge/Claude_AI-181818?style=for-the-badge&logo=anthropic&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-121212?style=for-the-badge&logo=chainlink&logoColor=white)
-
-### 🧰 Development Tools
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge&logo=visual-studio&logoColor=white)
-![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellij-idea&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-
----
-
-## 🎯 Areas of Expertise
+## 🏆 Achievements & Certifications
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🔧 Data Engineering
-- ETL/ELT Pipeline Development
-- Databricks Lakehouse & Medallion Architecture
-- Data Contract Validation (dcvpg)
-- Apache Spark, Kafka & Streaming Ingestion
-- Azure Data Factory & Lakeflow Connect (CDC)
-- Snowflake, Delta Lake & Unity Catalog
-- Star Schema & Dimensional Modeling
-- Big Data Processing
+**🎖️ Awards**
+- 🥈 1st Runner-Up, SDG Youth Challenge 2025 (ICBI 2025, UoK)
+
+**🏅 GitHub Achievements**
+- ⚡ Quickdraw · 🦈 Pull Shark ×2 · 🎯 YOLO · 🤝 Pair Extraordinaire
+
+**🏛️ Memberships**
+- The Institute of Analytics (Student Member)
+- CA Sri Lanka (Corporate Level Student)
 
 </td>
 <td width="50%" valign="top">
 
-### 💻 Software Development
-- ASP.NET MVC & Web API
-- C# .NET Framework
-- RESTful API Design
-- Microservices Architecture
-- Azure Cloud Services
-- CI/CD with Azure DevOps
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 📊 Data Analytics & BI
-- Power BI Dashboard Development
-- SQL Database Management
-- Statistical Analysis
-- Data Visualization
-- KPI Tracking & Reporting
-- Business Intelligence
-
-</td>
-<td width="50%" valign="top">
-
-### 🤖 AI & Automation
-- N8N Workflow Automation
-- RAG Applications
-- AI-Powered Solutions
-- LocalGPT & LLM Integration
-- Process Automation
-- Intelligent Document Processing
+| Certification | Status |
+|---|---|
+| DataCamp Associate Data Analyst | ✅ |
+| DataCamp Data Analyst in SQL | ✅ |
+| DataCamp Python Data Associate | ✅ |
+| SnowPro Associate: Platform | 🔄 |
+| Microsoft Fabric Analytics Engineer | 🔄 |
 
 </td>
 </tr>
 </table>
 
----
+## 👥 Leadership & Community
 
-## 🏆 Achievements & Certifications
+<div align="center">
 
-### 🎖️ Awards
-- 🥈 **1st Runner-Up** at SDG Youth Challenge 2025 (ICBI 2025, University of Kelaniya)
+| 🎓 AISSA (UoK) | 🦁 Leo Club (UoK) | 💻 FOSS Community |
+|:---:|:---:|:---:|
+| IT Coordinator | PR & Marketing Coordinator | Active Member |
 
-### 🏅 GitHub Achievements
-⚡ Quickdraw · 🦈 Pull Shark ×2 · 🎯 YOLO · 🤝 Pair Extraordinaire
+</div>
 
-### 📜 Certifications
-
-| Certification | Provider | Status |
-|---|---|---|
-| Certified Associate Data Analyst | DataCamp | ✅ Completed |
-| Data Analyst in SQL | DataCamp | ✅ Completed |
-| Certified Python Data Associate | DataCamp | ✅ Completed |
-| SnowPro Associate: Platform Certification | Snowflake | 🔄 In Progress |
-| Microsoft Fabric Analytics Engineer Associate | Microsoft | 🔄 In Progress |
-
-### 🎓 Professional Qualifications
-- **The Institute of Analytics**: Student Member (ID: 2507B17750)
-- **Chartered Accountants of Sri Lanka**: Corporate Level Student
-
----
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
 ## 📊 GitHub Analytics
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=pasindudilshan1&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=1a1b27&title_color=00D9FF&icon_color=00D9FF&text_color=c9d1d9"/>
-<img height="180em" src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=pasindudilshan1&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=1a1b27&title_color=00D9FF&text_color=c9d1d9"/>
+<img height="170" src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=pasindudilshan1&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=00D9FF&icon_color=00D9FF&text_color=c9d1d9&rank_icon=github"/>
+<img height="170" src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=pasindudilshan1&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00D9FF&text_color=c9d1d9"/>
 
-<img src="https://streak-stats.demolab.com/?user=pasindudilshan1&theme=tokyonight&hide_border=true&background=1a1b27&stroke=00D9FF&ring=00D9FF&fire=00D9FF&currStreakLabel=00D9FF" alt="GitHub Streak"/>
+<img src="https://streak-stats.demolab.com/?user=pasindudilshan1&theme=tokyonight&hide_border=true&background=0d1117&stroke=00D9FF&ring=00D9FF&fire=FF6B6B&currStreakLabel=00D9FF" alt="GitHub Streak"/>
 
-<img src="https://github-profile-trophy.vercel.app/?username=pasindudilshan1&theme=tokyonight&no-frame=true&no-bg=false&margin-w=4&row=1&column=7" alt="GitHub Trophies"/>
+<img src="https://github-profile-trophy.vercel.app/?username=pasindudilshan1&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=1&column=7" alt="Trophies"/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=pasindudilshan1&theme=tokyo-night&hide_border=true&bg_color=1a1b27&color=00D9FF&line=00D9FF&point=c9d1d9" alt="Contribution Graph"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=pasindudilshan1&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=00D9FF&line=7F00FF&point=ffffff&area=true" width="100%" alt="Contribution graph"/>
+
+<!-- Animated snake eating the contribution grid (generated by .github/workflows/snake.yml) -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pasindudilshan1/pasindudilshan1/output/github-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/pasindudilshan1/pasindudilshan1/output/github-snake.svg"/>
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/pasindudilshan1/pasindudilshan1/output/github-snake-dark.svg"/>
+</picture>
 
 </div>
 
----
-
-## 👥 Leadership & Community
-
-<table>
-<tr>
-<td align="center" width="33%">
-
-### 🎓 AISSA (UoK)
-**IT Coordinator**
-Organizing Committee
-
-</td>
-<td align="center" width="33%">
-
-### 🦁 Leo Club (UoK)
-**PR & Marketing Coordinator**
-Organizing Committee
-
-</td>
-<td align="center" width="33%">
-
-### 💻 FOSS Community
-**Active Member**
-University of Kelaniya
-
-</td>
-</tr>
-</table>
-
----
-
 ## ⚡ About Me in Code
 
-```javascript
-const pasindu = {
-  title: "Data Engineer & .NET Developer",
-  currentCompany: "AffixCon (Data Engineer, 6+ months, ongoing)",
-  previousCompany: "AlgotechSys (Software Developer Trainee)",
-  education: {
-    primary: "BSc. IT @ UCSC",
-    secondary: "BBM (Hons) AIS @ University of Kelaniya"
-  },
-  openSource: {
-    flagship: "dcvpg - Data Contract Validator & Pipeline Guardian",
-    mission: "Catch schema drift & quality violations before production"
-  },
-  technologies: {
-    dataEngineering: ["Databricks", "Spark", "Delta Lake", "Kafka", "Snowflake",
-                      "Airflow", "Azure Data Factory", "dbt", "Hadoop"],
-    backend: ["C#", "ASP.NET MVC", "Web API", "Node.js"],
-    frontend: ["React", "Angular", "Flutter", "JavaScript"],
-    dataAnalytics: ["Power BI", "Tableau", "SQL", "Python", "Excel"],
-    cloud: ["Azure", "AWS", "Google Cloud", "Docker"],
-    databases: ["SQL Server", "MySQL", "PostgreSQL", "MongoDB", "Supabase"],
-    automation: ["N8N", "Azure Functions", "Lambda"],
-    ai: ["OpenAI", "Claude AI", "LangChain", "LocalGPT", "Mosaic AI"]
-  },
-  githubStats: {
-    repos: 47,
-    achievements: ["Quickdraw", "Pull Shark x2", "YOLO", "Pair Extraordinaire"]
-  },
-  currentFocus: [
-    "Production Data Pipelines @ AffixCon",
-    "dcvpg - Open Source Data Quality Tool",
-    "Databricks Lakehouse Architecture",
-    "Microsoft Fabric Analytics"
-  ],
-  achievements: {
-    competition: "1st Runner-Up - SDG Youth Challenge 2025",
-    memberships: ["Institute of Analytics", "CA Sri Lanka"]
-  },
-  funFact: "I build data pipelines by day, guard them by night with dcvpg! 🛡️"
-};
+```csharp
+public sealed class Pasindu : DataEngineer, IDotNetDeveloper, IOpenSourceCreator
+{
+    public string Role        => "Data Engineer @ AffixCon";
+    public string Previously  => "Software Developer Trainee @ AlgotechSys";
+    public string[] Education => ["BSc IT @ UCSC", "BBM (Hons) AIS @ University of Kelaniya"];
+    public string Flagship    => "dcvpg: Data Contract Validator & Pipeline Guardian";
+
+    public Dictionary<string, string[]> Stack => new()
+    {
+        ["Data"]  = ["Databricks", "Spark", "Delta Lake", "Kafka", "Snowflake", "Airflow", "dbt", "ADF"],
+        ["Code"]  = ["C#", "ASP.NET MVC", "Web API", "Python", "SQL"],
+        ["Cloud"] = ["Azure", "AWS", "GCP", "Docker"],
+        ["AI"]    = ["OpenAI", "Claude", "LangChain", "Mosaic AI", "N8N"]
+    };
+
+    public string FunFact => "I build data pipelines by day and guard them by night with dcvpg 🛡️";
+}
 ```
 
----
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
-## 🌐 Let's Connect!
+## 🌐 Let's Connect
 
 <div align="center">
 
-I'm always excited to connect with fellow developers, data enthusiasts, and tech professionals!
+**Open to:** 💼 Data Engineering & .NET roles · 🤝 Open-source collaboration (especially dcvpg) · 🚀 Freelance & consulting · 💡 Tech talks
 
-**Open to:** 💼 Full-time Data Engineering & .NET roles · 🤝 Open-source collaborations (especially dcvpg!) · 💡 Tech discussions · 🚀 Freelance & consulting
+<br/>
 
-<br>
+<a href="https://www.pasindupremarathna.dev"><img src="https://img.shields.io/badge/🌐_Visit_My_Website-00D9FF?style=for-the-badge"/></a>
+<a href="https://www.linkedin.com/in/pasindu-premarathna-22888b314"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="mailto:pasindupremarathna11@gmail.com"><img src="https://img.shields.io/badge/Drop_a_Message-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://github.com/pasindudilshan1/dcvpg"><img src="https://img.shields.io/badge/⭐_Star_dcvpg-FFD700?style=for-the-badge&logo=github&logoColor=black"/></a>
 
-[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-Visit_My_Website-00D9FF?style=for-the-badge)](https://www.pasindupremarathna.dev)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect_with_me-0077B5?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/pasindu-premarathna-22888b314)
-[![Email](https://img.shields.io/badge/Email-Drop_a_message-D14836?style=for-the-badge&logo=gmail)](mailto:pasindupremarathna11@gmail.com)
-[![DataCamp](https://img.shields.io/badge/DataCamp-View_Portfolio-03EF62?style=for-the-badge&logo=datacamp)](https://www.datacamp.com/portfolio/premaraas22017)
-[![dcvpg](https://img.shields.io/badge/⭐_Star_dcvpg-Pipeline_Guardian-FFD700?style=for-the-badge&logo=github)](https://github.com/pasindudilshan1/dcvpg)
+<br/><br/>
 
----
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Dev quote"/>
 
-### 💭 Quote of the Day
+<br/>
 
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random Dev Quote"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=4000&pause=1000&color=7F00FF&center=true&vCenter=true&width=500&lines=Thanks+for+visiting!+%E2%9C%A8;Building+the+future%2C+one+commit+at+a+time." />
 
-<br>
-
-*"The best way to predict the future is to create it." Building the future, one commit at a time.*
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:00D9FF,100:1a1b27&height=120&section=footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,50:00D9FF,100:0f2027&height=140&section=footer&animation=twinkling" width="100%"/>
 
 </div>
